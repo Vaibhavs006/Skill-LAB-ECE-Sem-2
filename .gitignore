@@ -1,0 +1,12 @@
+# Logs, temporary and local files
+*.log
+*.tmp
+*.bak
+.env
+
+# Editor and OS files
+.DS_Store
+.vscode/
+.idea/
+*.swp
+
